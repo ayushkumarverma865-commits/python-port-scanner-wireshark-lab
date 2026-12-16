@@ -1,6 +1,6 @@
 # Python Port Scanner + Wireshark Lab
 
-A beginner cybersecurity lab by **Ayush Verma** to understand how network services expose themselves through open ports, and how to analyse your own network traffic with Wireshark.
+A beginner cybersecurity lab by **Ayush Kumar Verma** to understand how network services expose themselves through open ports, and how to analyse your own network traffic with Wireshark.
 
 > **Lab rule:** Only test your own computer and your own home lab. Never scan or capture anyone else's system or network without permission. The scanner enforces this: it only accepts `localhost` and private home-lab IP addresses.
 
